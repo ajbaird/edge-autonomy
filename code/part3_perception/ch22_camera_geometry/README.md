@@ -13,6 +13,6 @@
 - `src/undistort_lut.cpp`
 
 **Dependencies:** Eigen, OpenCV  
-**Target hardware:** Jetson, Pi 5 + camera
+**Target hardware:** Jetson, Pi CM5 + camera
 
 When implementation starts, add a `CMakeLists.txt` here. The top-level build picks it up automatically.

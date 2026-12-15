@@ -31,7 +31,7 @@ references.bib           Bibliography
 
 ## Building locally
 
-Requires Python ≥ 3.9 and Node.js ≥ 22.
+Requires Python ≥ 3.9 and Node.js 24 (LTS).
 
 ```bash
 python -m venv .venv && source .venv/bin/activate

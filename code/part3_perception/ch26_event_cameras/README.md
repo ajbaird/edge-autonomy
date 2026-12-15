@@ -17,6 +17,6 @@
 - `tests/test_event_representations.cpp`
 
 **Dependencies:** OpenEB (open-source Metavision SDK), Eigen, ROS 2  
-**Target hardware:** Pi 5 + Prophesee GenX320 (Platform B); recorded files on the Jetson
+**Target hardware:** Pi CM5 + Prophesee GenX320 (Platform B); recorded files on the Jetson
 
 When implementation starts, add a `CMakeLists.txt` here. The top-level build picks it up automatically.

@@ -15,6 +15,6 @@
 - `src/eskf_node.cpp`
 
 **Dependencies:** Eigen, ch03 lie.hpp  
-**Target hardware:** Jetson, Pi 5 + IMU + GNSS
+**Target hardware:** Jetson, Pi CM5 + IMU + GNSS
 
 When implementation starts, add a `CMakeLists.txt` here. The top-level build picks it up automatically.

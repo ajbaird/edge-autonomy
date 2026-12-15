@@ -1,4 +1,4 @@
-# Cross-compile for 64-bit ARM Linux (Jetson Orin, Raspberry Pi 5).
+# Cross-compile for 64-bit ARM Linux (Jetson Orin, Raspberry Pi CM5).
 #   cmake -B build-arm -DCMAKE_TOOLCHAIN_FILE=cmake/aarch64-linux-gnu.cmake \
 #         -DCMAKE_SYSROOT=/path/to/target/sysroot
 # Building natively on the device (no toolchain file) also works and is

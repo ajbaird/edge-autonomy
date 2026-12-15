@@ -29,4 +29,4 @@ This chapter is outlined but not yet written.
 
 - Python: LIF simulation, surrogate-gradient training of a small SNN on event data, MetaTF conversion and Akida deployment
 - C++: reference LIF layer for testing, Akida inference runner, GenX320 → Akida streaming pipeline
-- Hardware: BrainChip Akida on the Raspberry Pi 5 (Platform B)
+- Hardware: BrainChip AKD1500 M.2 card on the Raspberry Pi CM5 (Platform B)

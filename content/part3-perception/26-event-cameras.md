@@ -31,4 +31,4 @@ This chapter is outlined but not yet written.
 
 - Python: event simulator from video, representations, contrast-maximization optical flow, a small detector on event histograms
 - C++: GenX320 event reader (OpenEB), allocation-free on-device representation builder, ROS 2 event publisher
-- Hardware: Prophesee GenX320 on the Raspberry Pi 5 (Platform B)
+- Hardware: Prophesee GenX320 on the Raspberry Pi CM5 (Platform B)

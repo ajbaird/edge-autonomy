@@ -11,6 +11,6 @@
 - `src/dwconv_bench.cpp`
 
 **Dependencies:** common  
-**Target hardware:** Pi 5, Jetson
+**Target hardware:** Pi CM5, Jetson
 
 When implementation starts, add a `CMakeLists.txt` here. The top-level build picks it up automatically.

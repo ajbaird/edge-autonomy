@@ -13,6 +13,6 @@
 - `src/vo_frontend.cpp`
 
 **Dependencies:** Eigen, OpenCV  
-**Target hardware:** Pi 5, Jetson + camera
+**Target hardware:** Pi CM5, Jetson + camera
 
 When implementation starts, add a `CMakeLists.txt` here. The top-level build picks it up automatically.

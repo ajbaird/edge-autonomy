@@ -11,7 +11,7 @@ This chapter is outlined but not yet written.
 
 - End-to-end perception feeding the Part I planner
 - Two pipelines side by side: frame camera → TensorRT detector on the Jetson, and GenX320 event camera →
-  Akida on the Pi 5, fused into one tracker
+  Akida on the CM5, fused into one tracker
 - System-level latency budget and failure analysis
 
 ## Key derivations

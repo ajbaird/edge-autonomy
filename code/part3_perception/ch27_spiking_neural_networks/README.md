@@ -16,6 +16,6 @@
 - `src/event_to_akida_pipeline.cpp`
 
 **Dependencies:** BrainChip Akida runtime and driver (MetaTF models), OpenEB, ch26  
-**Target hardware:** Pi 5 + BrainChip Akida (Platform B)
+**Target hardware:** Pi CM5 + BrainChip Akida (Platform B)
 
 When implementation starts, add a `CMakeLists.txt` here. The top-level build picks it up automatically.

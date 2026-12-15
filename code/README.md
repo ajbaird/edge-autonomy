@@ -1,12 +1,12 @@
 # Deployable C++ code
 
 The book's chapters contain the **Python** reference implementations. This folder holds the matching
-**deployable C++** for edge devices (Jetson Orin, Raspberry Pi 5), one module per chapter:
+**deployable C++** for edge devices (Jetson Orin, Raspberry Pi CM5), one module per chapter:
 
 ```
 code/
 ├── CMakeLists.txt              top-level build; adds every module that has a CMakeLists.txt
-├── cmake/aarch64-linux-gnu.cmake   cross-compile toolchain for Jetson / Pi 5
+├── cmake/aarch64-linux-gnu.cmake   cross-compile toolchain for Jetson / Pi CM5
 ├── common/                     shared timing, benchmarking, and type helpers
 ├── part0_foundations/ch01_… ch04_…
 ├── part1_estimation_planning/ch05_… ch13_…

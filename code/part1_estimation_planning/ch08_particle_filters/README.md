@@ -12,6 +12,6 @@
 - `src/mcl_node.cpp`
 
 **Dependencies:** Eigen  
-**Target hardware:** Pi 5, Jetson + 2D LiDAR
+**Target hardware:** Pi CM5, Jetson + 2D LiDAR
 
 When implementation starts, add a `CMakeLists.txt` here. The top-level build picks it up automatically.

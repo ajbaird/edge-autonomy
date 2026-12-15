@@ -52,7 +52,8 @@ estimation, planning, learning, or perception algorithms on real hardware. The t
 two platforms that contrast with each other:
 
 - **Platform A: GPU SoC.** NVIDIA Jetson Orin Nano Super Developer Kit (CUDA, TensorRT).
-- **Platform B: neuromorphic.** Raspberry Pi 5 with a BrainChip Akida accelerator, paired with a Prophesee
+- **Platform B: neuromorphic.** Raspberry Pi Compute Module 5 on its IO Board with a BrainChip AKD1500 M.2 card,
+  paired with a Prophesee
   GenX320 event camera for the event-based perception chapters.
 
 Most of the material is hardware-agnostic; the platforms are where we measure it.

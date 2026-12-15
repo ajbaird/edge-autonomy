@@ -10,7 +10,7 @@ This chapter is outlined but not yet written.
 ## What this chapter covers
 
 - The two platforms used throughout the book: a GPU SoC (Platform A, NVIDIA Jetson Orin Nano) and a
-  neuromorphic accelerator (Platform B, Raspberry Pi 5 + BrainChip Akida)
+  neuromorphic accelerator (Platform B, Raspberry Pi CM5 + BrainChip AKD1500)
 - CPU, GPU, NPU, and neuromorphic architectures: von Neumann vs. dataflow vs. event-driven compute
 - Compute, memory-bandwidth, and power budgets
 - Latency vs. throughput; deadline, jitter, and worst-case execution time
