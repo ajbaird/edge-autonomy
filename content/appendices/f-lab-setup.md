@@ -17,7 +17,7 @@ All derivations, all Python, and building and unit-testing all C++ on the host.
 | Software | Purpose | Chapters |
 |---|---|---|
 | Python 3.11+, NumPy, SciPy, Matplotlib, Jupyter | Python reference implementations | all |
-| Node.js 20 LTS, `jupyter-book` ≥ 2 | Building this book locally | — |
+| Node.js ≥ 22, `jupyter-book` ≥ 2 | Building this book locally | — |
 | CMake ≥ 3.20, Ninja, a C++17 compiler | Building the C++ modules | all |
 | Eigen 3.4 | Linear algebra for all C++ code | all |
 | Docker | Reproducible ARM64 / ROS 2 environments on a Mac or PC | 4, 13, 21, 30 |
