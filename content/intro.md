@@ -17,9 +17,11 @@ It is organized around three questions every autonomous system must answer:
 2. **What should I do?** (Part II: policy discovery and execution). Reinforcement and imitation learning,
    and then the hard part: compressing a learned policy and running it safely inside a real-time control loop.
 3. **What do I see?** (Part III: perception and detection). Camera and LiDAR geometry, efficient neural
-   detectors, multi-object tracking, and inference optimization on edge accelerators.
+   detectors, event cameras and spiking neural networks, multi-object tracking, and inference optimization on edge accelerators.
 
-Part 0 lays the foundations shared by all three: numerical precision, probability on manifolds, and the
+Two foundational parts come first. **Mathematical Background** (M1–M6) is a working refresher on linear algebra,
+calculus, probability, dynamical systems, optimization, and machine learning. **Part 0** covers the engineering
+foundations shared by all three themes: edge hardware, numerical precision, Bayes filters on manifolds, and the
 deployment toolchain.
 
 ## How each chapter is built
@@ -47,14 +49,19 @@ Each chapter also includes a **numerical pitfalls** box and exercises.
 
 Engineers who are comfortable with linear algebra, probability, and some programming, and who need to ship
 estimation, planning, learning, or perception algorithms on real hardware. The target hardware is
-**edge SoCs and GPUs** (NVIDIA Jetson, Raspberry Pi–class boards, Coral/Hailo-style NPUs). Most of the material is
-hardware-agnostic.
+two platforms that contrast with each other:
+
+- **Platform A: GPU SoC.** NVIDIA Jetson Orin Nano Super Developer Kit (CUDA, TensorRT).
+- **Platform B: neuromorphic.** Raspberry Pi 5 with a BrainChip Akida accelerator, paired with a Prophesee
+  GenX320 event camera for the event-based perception chapters.
+
+Most of the material is hardware-agnostic; the platforms are where we measure it.
 
 ## Code
 
 The Python reference implementations live inside the chapters, so you can read and run them alongside the math.
 The deployable C++ for edge devices lives in the [`code/`](https://github.com/ajbaird/edge-autonomy/tree/main/code)
 directory of the repository, as a CMake project with one module per chapter.
-To set up hardware for following along, see [](./appendices/f-lab-setup.md).
+To set up hardware for following along, see [](./appendices/c-lab-setup.md).
 
-See [](./appendices/d-notation.md) for notation used throughout.
+See [](./appendices/a-notation.md) for notation used throughout.

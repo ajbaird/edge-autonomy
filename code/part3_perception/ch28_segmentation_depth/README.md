@@ -1,4 +1,4 @@
-# Ch 26 — Segmentation and Depth
+# Ch 28 — Segmentation and Depth
 
 **Status:** planned. Nothing is implemented yet; we build the files one at a time.
 

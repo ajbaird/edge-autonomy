@@ -1,4 +1,4 @@
-# Ch 27 — LiDAR and Point Clouds
+# Ch 29 — LiDAR and Point Clouds
 
 **Status:** planned. Nothing is implemented yet; we build the files one at a time.
 

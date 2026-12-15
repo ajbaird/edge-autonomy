@@ -1,4 +1,4 @@
-# Ch 30 — Case Study: Detection → Tracking → Planning
+# Ch 32 — Case Study: Detection → Tracking → Planning
 
 **Status:** planned. Nothing is implemented yet; we build the files one at a time.
 

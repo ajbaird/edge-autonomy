@@ -11,10 +11,11 @@ hardware. It covers Kalman filters, route planning, learned policies, and percep
 
 | Part | Theme |
 |---|---|
-| 0 | Foundations: edge hardware, numerics, probability and Lie groups, toolchain |
+| M | Mathematical background: linear algebra, calculus, probability, dynamical systems, optimization, ML basics |
+| 0 | Foundations: edge hardware, numerics, Bayes filters and Lie groups, toolchain |
 | I | Estimation and planning: Kalman filters (KF/EKF/UKF/ESKF), particle filters, factor graphs, A*, RRT*, MPC |
 | II | Policy discovery and execution: MDPs, PPO/SAC, model-based RL, imitation, sim-to-real, quantization, safety filters |
-| III | Perception and detection: camera geometry, VO, efficient CNNs, detection, depth, point clouds, tracking, TensorRT |
+| III | Perception and detection: camera geometry, VO, efficient CNNs, detection, event cameras, spiking networks / neuromorphic, depth, point clouds, tracking, TensorRT and Akida |
 
 Every chapter goes **derivation → Python reference → C/C++ implementation → profiling on target**.
 

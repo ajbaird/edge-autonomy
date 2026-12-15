@@ -1,4 +1,4 @@
-# Ch 3 — Probability and Geometry for Robots
+# Ch 3 — Bayes Filters and Geometry for Robots
 
 **Status:** planned. Nothing is implemented yet; we build the files one at a time.
 

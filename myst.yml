@@ -37,6 +37,14 @@ project:
     '\argmax': '\operatorname*{arg\,max}'
   toc:
     - file: content/intro.md
+    - file: content/part-m-math-background/index.md
+      children:
+        - file: content/part-m-math-background/m1-linear-algebra.md
+        - file: content/part-m-math-background/m2-calculus.md
+        - file: content/part-m-math-background/m3-probability.md
+        - file: content/part-m-math-background/m4-dynamical-systems.md
+        - file: content/part-m-math-background/m5-optimization.md
+        - file: content/part-m-math-background/m6-machine-learning.md
     - file: content/part0-foundations/index.md
       children:
         - file: content/part0-foundations/01-edge-landscape.md
@@ -70,19 +78,18 @@ project:
         - file: content/part3-perception/23-visual-odometry.md
         - file: content/part3-perception/24-efficient-cnns.md
         - file: content/part3-perception/25-object-detection.md
-        - file: content/part3-perception/26-segmentation-depth.md
-        - file: content/part3-perception/27-point-clouds.md
-        - file: content/part3-perception/28-multi-object-tracking.md
-        - file: content/part3-perception/29-inference-optimization.md
-        - file: content/part3-perception/30-case-study-perception-pipeline.md
+        - file: content/part3-perception/26-event-cameras.md
+        - file: content/part3-perception/27-spiking-neural-networks.md
+        - file: content/part3-perception/28-segmentation-depth.md
+        - file: content/part3-perception/29-point-clouds.md
+        - file: content/part3-perception/30-multi-object-tracking.md
+        - file: content/part3-perception/31-inference-optimization.md
+        - file: content/part3-perception/32-case-study-perception-pipeline.md
     - file: content/appendices/index.md
       children:
-        - file: content/appendices/a-linear-algebra.md
-        - file: content/appendices/b-matrix-calculus.md
-        - file: content/appendices/c-optimization.md
-        - file: content/appendices/d-notation.md
-        - file: content/appendices/e-hardware.md
-        - file: content/appendices/f-lab-setup.md
+        - file: content/appendices/a-notation.md
+        - file: content/appendices/b-hardware.md
+        - file: content/appendices/c-lab-setup.md
 site:
   template: book-theme
   options:

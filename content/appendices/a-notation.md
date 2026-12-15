@@ -1,5 +1,5 @@
 ---
-title: "Appendix D: Notation"
+title: "Appendix A: Notation"
 ---
 
 Notation is shared across the whole book. The macros in the right-hand column are defined once in `myst.yml`

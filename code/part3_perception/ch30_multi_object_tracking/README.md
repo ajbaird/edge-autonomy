@@ -1,4 +1,4 @@
-# Ch 28 — Multi-Object Tracking
+# Ch 30 — Multi-Object Tracking
 
 **Status:** planned. Nothing is implemented yet; we build the files one at a time.
 
