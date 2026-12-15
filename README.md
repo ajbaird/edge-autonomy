@@ -5,7 +5,7 @@
 An open, mathematically detailed online book about deploying advanced autonomy algorithms on embedded edge
 hardware. It covers Kalman filters, route planning, learned policies, and perception models.
 
-📖 **Read online:** https://ajbaird.github.io/edge-autonomy/
+📖 **Read online:** https://austinbaird.dev/edge-autonomy/
 
 ## Structure
 
