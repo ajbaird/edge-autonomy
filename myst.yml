@@ -1,0 +1,90 @@
+# Jupyter Book 2 (MyST) configuration
+# Docs: https://jupyterbook.org  |  https://mystmd.org/guide
+version: 1
+project:
+  id: embedded-autonomy
+  title: "Embedded Autonomy"
+  subtitle: "Estimation, Planning, Learning, and Perception at the Edge"
+  description: >-
+    A mathematically detailed guide to deploying Kalman filters, planners,
+    learned policies, and perception models on embedded edge hardware.
+  authors:
+    - name: Austin Baird
+  github: https://github.com/ajbaird/edge-autonomy
+  license:
+    content: CC-BY-4.0
+    code: MIT
+  bibliography:
+    - references.bib
+  numbering:
+    headings: true
+    equation: true
+    figure: true
+    theorem: true
+  # Shared math macros — keep notation consistent across every chapter.
+  math:
+    '\R': '\mathbb{R}'
+    '\E': '\mathbb{E}'
+    '\N': '\mathcal{N}'
+    '\Cov': '\operatorname{Cov}'
+    '\Var': '\operatorname{Var}'
+    '\tr': '\operatorname{tr}'
+    '\diag': '\operatorname{diag}'
+    '\T': '^{\top}'
+    '\SO': '\mathrm{SO}(#1)'
+    '\SE': '\mathrm{SE}(#1)'
+    '\argmin': '\operatorname*{arg\,min}'
+    '\argmax': '\operatorname*{arg\,max}'
+  toc:
+    - file: content/intro.md
+    - file: content/part0-foundations/index.md
+      children:
+        - file: content/part0-foundations/01-edge-landscape.md
+        - file: content/part0-foundations/02-numerical-foundations.md
+        - file: content/part0-foundations/03-probability-for-robots.md
+        - file: content/part0-foundations/04-deployment-toolchain.md
+    - file: content/part1-estimation-planning/index.md
+      children:
+        - file: content/part1-estimation-planning/05-kalman-filter.md
+        - file: content/part1-estimation-planning/06-nonlinear-filters.md
+        - file: content/part1-estimation-planning/07-robust-filtering.md
+        - file: content/part1-estimation-planning/08-particle-filters.md
+        - file: content/part1-estimation-planning/09-factor-graphs.md
+        - file: content/part1-estimation-planning/10-graph-search.md
+        - file: content/part1-estimation-planning/11-sampling-planners.md
+        - file: content/part1-estimation-planning/12-trajectory-optimization.md
+        - file: content/part1-estimation-planning/13-case-study-fusion-planning.md
+    - file: content/part2-learning/index.md
+      children:
+        - file: content/part2-learning/14-mdps.md
+        - file: content/part2-learning/15-policy-gradients.md
+        - file: content/part2-learning/16-model-based-rl.md
+        - file: content/part2-learning/17-imitation-learning.md
+        - file: content/part2-learning/18-sim-to-real.md
+        - file: content/part2-learning/19-policy-compression.md
+        - file: content/part2-learning/20-policies-on-the-edge.md
+        - file: content/part2-learning/21-case-study-policy-deployment.md
+    - file: content/part3-perception/index.md
+      children:
+        - file: content/part3-perception/22-camera-geometry.md
+        - file: content/part3-perception/23-visual-odometry.md
+        - file: content/part3-perception/24-efficient-cnns.md
+        - file: content/part3-perception/25-object-detection.md
+        - file: content/part3-perception/26-segmentation-depth.md
+        - file: content/part3-perception/27-point-clouds.md
+        - file: content/part3-perception/28-multi-object-tracking.md
+        - file: content/part3-perception/29-inference-optimization.md
+        - file: content/part3-perception/30-case-study-perception-pipeline.md
+    - file: content/appendices/index.md
+      children:
+        - file: content/appendices/a-linear-algebra.md
+        - file: content/appendices/b-matrix-calculus.md
+        - file: content/appendices/c-optimization.md
+        - file: content/appendices/d-notation.md
+        - file: content/appendices/e-hardware.md
+        - file: content/appendices/f-lab-setup.md
+site:
+  template: book-theme
+  options:
+    logo_text: "Embedded Autonomy"
+    folders: true
